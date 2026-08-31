@@ -9,6 +9,7 @@ import { SevereWarningsCenter } from './components/SevereWarningsCenter';
 import { WeatherSimulationEngine } from './components/WeatherSimulationEngine';
 import { RegionalTrendForecaster } from './components/RegionalTrendForecaster';
 import { RefreshCw, Radio } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export default function App() {
   const [currentLocation, setCurrentLocation] = useState<LocationInfo>(GLOBAL_PRESET_LOCATIONS[0]);
@@ -117,6 +118,8 @@ export default function App() {
           </div>
         </div>
       </footer>
+      
+      <SpeedInsights />
     </div>
   );
 }
